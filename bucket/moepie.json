@@ -1,16 +1,16 @@
 {
-    "version": "0.1.13",
+    "version": "0.1.14",
     "description": "Unified model, provider, and gateway manager for AI coding agents. 77",
     "homepage": "https://github.com/lingqiqi5211/moepie",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lingqiqi5211/moepie/releases/download/v0.1.13/moepie-windows-amd64.exe#/moepie.exe",
-            "hash": "4f6a949fa19c8a3485ef0f8abbdaf2bb4d5a813847a5a1de4215618070cda378"
+            "url": "https://github.com/lingqiqi5211/moepie/releases/download/v0.1.14/moepie-windows-amd64.exe#/moepie.exe",
+            "hash": "a54e150091a9b5b36c785ef4a7aced945180f2fc6b4909679846f555da424068"
         },
         "arm64": {
-            "url": "https://github.com/lingqiqi5211/moepie/releases/download/v0.1.13/moepie-windows-arm64.exe#/moepie.exe",
-            "hash": "96a7b52e52a92fdaa15cdd0be8e591241aacb5ebc8d78c031106d3eff69e95e0"
+            "url": "https://github.com/lingqiqi5211/moepie/releases/download/v0.1.14/moepie-windows-arm64.exe#/moepie.exe",
+            "hash": "40295d6be1c39cd5646df6083a77cd8201252aa2de24713181e38a23873a2103"
         }
     },
     "pre_install": [
