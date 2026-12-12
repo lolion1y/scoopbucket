@@ -1,5 +1,5 @@
 {
-    "version": "2.8.2",
+    "version": "2.8.3",
     "description": "Freeware Image & Animation Viewer for Windows",
     "homepage": "https://www.nyam.pe.kr/dev/imagine/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://raw.githubusercontent.com/nyam1003/imagine/main/x64/Imagine_2.8.2_x64_Unicode_Full.zip",
-            "hash": "0d56553f48882c39a208164a5a13960d41415d8abcdcb7c8437bad9a63110840",
+            "url": "https://raw.githubusercontent.com/nyam1003/imagine/main/x64/Imagine_2.8.3_x64_Unicode_Full.zip",
+            "hash": "f5a44b8ecb6556d0f32a59c41b990435bb9114b13afad8b1f077f674fe41c242",
             "bin": "Imagine64.exe",
             "shortcuts": [
                 [
@@ -19,8 +19,8 @@
             ]
         },
         "32bit": {
-            "url": "https://raw.githubusercontent.com/nyam1003/imagine/main/Imagine_2.8.2_Unicode_Full.zip",
-            "hash": "d8e778f2d8a2472e399497281cc50206debd71c89222f88d5ab2534cb9e725c8",
+            "url": "https://raw.githubusercontent.com/nyam1003/imagine/main/Imagine_2.8.3_Unicode_Full.zip",
+            "hash": "273fa9356346b641143322285edb654ef8f69dfba5afe024d7b11dca63087444",
             "bin": "Imagine.exe",
             "shortcuts": [
                 [
