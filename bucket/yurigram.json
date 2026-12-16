@@ -1,5 +1,5 @@
 {
-    "version": "7.4.7-1",
+    "version": "7.5.3-1",
     "description": "Yet another 3rd-party tdesktop client. Rua.",
     "homepage": "https://github.com/Revincx/Yurigram",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Revincx/Yurigram/releases/download/7.4.7-1/Yurigram_Win_7.4.7-1_x64.zip",
-            "hash": "e5d1f3a94ec499c6c5dff7c257dca29c4756cd5595ef168ba971cf1a9bc014b1"
+            "url": "https://github.com/Revincx/Yurigram/releases/download/7.5.3-1/Yurigram_Win_7.5.3-1_x64.zip",
+            "hash": "1ba554d13890a484167441ee2d5373f935b64647553d6ff8c33fc07c9bfabf94"
         }
     },
     "pre_install": "Remove-Item \"$dir\\Updater.exe\" -Force -ErrorAction SilentlyContinue",
